@@ -1,0 +1,44 @@
+# Build output
+build/
+out/
+Debug/
+Release/
+*.o
+*.obj
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# IDE
+.vscode/
+.cache/
+.idea/
+*.code-workspace
+
+# STM32CubeIDE
+.metadata/
+.settings/
+.cproject
+.project
+Debug/
+RemoteSystemsTempFiles/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs / temp
+*.log
+out.txt
