@@ -1,0 +1,2 @@
+# Layer 2 — BSP (Board Support Package)
+# audio_in / audio_out / uart_drv / led_drv 等放這裡

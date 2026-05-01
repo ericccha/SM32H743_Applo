@@ -47,10 +47,23 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
     Core/Src/my_test.c   # ← 加這行 多加的 實驗用而已
     Core/Src/led_control.c
+
+    # ===== M0: 5-layer skeleton =====
+    # Layer 4 - Service / OSAL
+    Core/Service/osal/osal.c
 )
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined include paths
+    # ===== M0: 5-layer skeleton =====
+    Core/Bsp
+    Core/Middleware
+    Core/Middleware/effects
+    Core/Service
+    Core/Service/osal
+    Core/Service/cmd
+    Core/Service/audio
+    Core/App
 )
 
 # Add project symbols (macros)
