@@ -42,3 +42,4 @@ desktop.ini
 # Logs / temp
 *.log
 out.txt
+Core/Service/osal/OSAL_Design_Guide.md
